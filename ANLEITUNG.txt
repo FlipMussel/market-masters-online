@@ -1,1 +1,10 @@
-Entpacken. Dateien auf GitHub hochladen. Render.com > New Web Service > GitHub-Repository. Build: npm install; Start: npm start. Beide Spieler öffnen dieselbe Render-HTTPS-Adresse. Host erstellt Raum; Gast tritt über Link bei; beide Bereit; Host startet. Lokal: Node.js installieren, npm install, npm start, http://localhost:3000. Nicht die HTML-Datei direkt öffnen. Server-Neustart löscht Räume.
+MARKET MASTERS - DAUERHAFTES ADMIN-PASSWORT
+
+1. ZIP entpacken und index.html, server.js, package.json und ANLEITUNG.txt in GitHub ersetzen.
+2. Eine dauerhafte PostgreSQL-Datenbank anlegen (z.B. bei einem verwalteten PostgreSQL-Anbieter).
+3. In Render Web Service > Environment die geheime Variable DATABASE_URL mit der PostgreSQL-Verbindungsadresse setzen. Nicht in GitHub eintragen.
+4. Optional ADMIN_PASSWORD als Startpasswort setzen (nur beim ersten Anlegen des Datenbankeintrags). Ohne diese Variable ist das Startpasswort 67Admin.
+5. Deploy starten und Logs auf "Admin-Passwortspeicher bereit" pruefen.
+6. Im Spiel Admin freischalten und Passwort aendern. Neues Passwort bleibt in PostgreSQL ueber Server-Neustarts/Deployments erhalten.
+
+OHNE DATABASE_URL ist die Admin-Anmeldung absichtlich gesperrt, statt faelschlich dauerhafte Speicherung vorzugeben. DATABASE_SSL=false nur fuer vertrauenswuerdige lokale Datenbanken verwenden. Datenbank-Backups sind empfehlenswert.
